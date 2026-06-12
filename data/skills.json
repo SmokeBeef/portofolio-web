@@ -1,0 +1,10 @@
+[
+  { "name": "JavaScript / TypeScript", "level": 90, "cat": "Language" },
+  { "name": "React & Next.js", "level": 88, "cat": "Frontend" },
+  { "name": "Node.js & Express", "level": 85, "cat": "Backend" },
+  { "name": "Python", "level": 75, "cat": "Language" },
+  { "name": "PostgreSQL / MongoDB", "level": 80, "cat": "Database" },
+  { "name": "Docker & CI/CD", "level": 72, "cat": "DevOps" },
+  { "name": "AWS / GCP", "level": 68, "cat": "Cloud" },
+  { "name": "UI/UX & Figma", "level": 70, "cat": "Design" }
+]

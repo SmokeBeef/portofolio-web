@@ -1,0 +1,23 @@
+[
+  {
+    "role": "Senior Full-Stack Developer",
+    "company": "TechNusa",
+    "period": "2024 — Present",
+    "active": true,
+    "desc": "Leading a squad of 4 devs building a B2B logistics platform. Cut deployment time 60% by introducing CI/CD pipelines, mentoring junior party members along the way."
+  },
+  {
+    "role": "Full-Stack Developer",
+    "company": "Kreatif Labs",
+    "period": "2022 — 2024",
+    "active": false,
+    "desc": "Shipped 12+ client web apps from landing pages to full SaaS products. Main loot: deep React expertise and the ability to survive scope creep boss fights."
+  },
+  {
+    "role": "Junior Web Developer",
+    "company": "StartupX",
+    "period": "2020 — 2022",
+    "active": false,
+    "desc": "First spawn point. Built and maintained company websites, learned the sacred arts of Git, code review and not pushing to main on Fridays."
+  }
+]

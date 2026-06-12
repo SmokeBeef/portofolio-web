@@ -1,0 +1,34 @@
+[
+  {
+    "icon": "🛒",
+    "title": "ShopVerse",
+    "desc": "Full-stack e-commerce platform with real-time inventory, payment gateway integration and an admin analytics dashboard. 10k+ monthly users.",
+    "tags": ["Next.js", "Node", "PostgreSQL"],
+    "rarity": "legendary",
+    "link": "https://github.com/devhandle/shopverse"
+  },
+  {
+    "icon": "💬",
+    "title": "ChatForge",
+    "desc": "Real-time chat app with channels, file sharing and end-to-end message delivery built on WebSockets.",
+    "tags": ["React", "Socket.io", "Redis"],
+    "rarity": "epic",
+    "link": "https://github.com/devhandle/chatforge"
+  },
+  {
+    "icon": "📊",
+    "title": "FinTrack API",
+    "desc": "REST API for personal finance tracking with JWT auth, budget alerts and bank CSV import.",
+    "tags": ["Express", "MongoDB", "JWT"],
+    "rarity": "rare",
+    "link": "https://github.com/devhandle/fintrack"
+  },
+  {
+    "icon": "🌦️",
+    "title": "Cuaca.id",
+    "desc": "Weather PWA for Indonesian cities with offline mode and hyper-local forecasts.",
+    "tags": ["Vue", "PWA", "OpenWeather"],
+    "rarity": "common",
+    "link": "https://github.com/devhandle/cuaca"
+  }
+]
